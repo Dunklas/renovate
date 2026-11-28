@@ -25,6 +25,7 @@ apply on their next Renovate run. Add repository-specific settings alongside
 - Limit concurrent dependency PRs to six.
 - Allow vulnerability alert updates outside the schedule.
 - Group minor and patch updates by manager.
+- Group Rust compiler and container updates across managers.
 - Track .NET SDK versions in mise and `dotnet-ef` versions in Dockerfiles.
 - Group .NET SDK/container updates and EF Core updates separately.
 
