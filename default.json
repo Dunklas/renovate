@@ -51,6 +51,19 @@
       "groupSlug": "{{manager}}-minor-patch"
     },
     {
+      "description": "Group Rust compiler and container updates",
+      "matchDatasources": [
+        "rust-version",
+        "docker"
+      ],
+      "matchPackageNames": [
+        "rust",
+        "rust-lang/rust"
+      ],
+      "groupName": "Rust toolchain",
+      "groupSlug": "rust-toolchain"
+    },
+    {
       "description": "Use custom extraction for the unsupported mise dotnet tool",
       "matchManagers": [
         "mise"
