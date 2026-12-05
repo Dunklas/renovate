@@ -3,15 +3,7 @@
   "extends": [
     "config:recommended"
   ],
-  "schedule": [
-    "* 0-5 * * 1"
-  ],
-  "updateNotScheduled": false,
   "prConcurrentLimit": 6,
-  "vulnerabilityAlerts": {
-    "schedule": [],
-    "updateNotScheduled": true
-  },
   "customManagers": [
     {
       "customType": "regex",
