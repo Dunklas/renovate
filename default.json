@@ -85,7 +85,9 @@
       "matchPackageNames": [
         "dotnet-ef",
         "Microsoft.EntityFrameworkCore",
-        "Microsoft.EntityFrameworkCore.*"
+        "Microsoft.EntityFrameworkCore.*",
+        "Npgsql",
+        "Npgsql.EntityFrameworkCore.PostgreSQL"
       ],
       "separateMajorMinor": true,
       "groupName": "EF Core",

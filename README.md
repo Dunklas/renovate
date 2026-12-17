@@ -26,6 +26,7 @@ apply on their next Renovate run. Add repository-specific settings alongside
 - Group Rust compiler and container updates across managers.
 - Track .NET SDK versions in mise and `dotnet-ef` versions in Dockerfiles.
 - Group .NET SDK/container updates and EF Core updates separately.
+- Include Npgsql and its PostgreSQL EF provider in the EF Core group.
 
 The .NET-specific rules only apply when matching dependencies are present.
 
