@@ -3,7 +3,11 @@
   "extends": [
     "config:recommended"
   ],
-  "prConcurrentLimit": 6,
+  "prConcurrentLimit": 0,
+  "prHourlyLimit": 0,
+  "branchConcurrentLimit": 0,
+  "timezone": "Europe/Stockholm",
+  "updateNotScheduled": false,
   "customManagers": [
     {
       "customType": "regex",
