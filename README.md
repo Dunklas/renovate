@@ -21,7 +21,10 @@ apply on their next Renovate run. Add repository-specific settings alongside
 ## Policy
 
 - Extend `config:recommended`.
-- Limit concurrent dependency PRs to six.
+- No concurrent PR, hourly PR, or concurrent branch limits.
+- Evaluate schedules in `Europe/Stockholm` time.
+- Keep routine branch creation and updates within each repository's schedule.
+- Security vulnerability alerts retain Renovate's default schedule bypass.
 - Group minor and patch updates by manager.
 - Group Rust compiler and container updates across managers.
 - Track .NET SDK versions in mise and `dotnet-ef` versions in Dockerfiles.
@@ -29,6 +32,21 @@ apply on their next Renovate run. Add repository-specific settings alongside
 - Include Npgsql and its PostgreSQL EF provider in the EF Core group.
 
 The .NET-specific rules only apply when matching dependencies are present.
+
+## Weekly slots
+
+Each consuming repository defines its own `schedule` in `renovate.json`.
+All windows run from 00:00 to 06:00, local Stockholm time (including daylight saving).
+
+| Day | Repositories | Schedule |
+| --- | --- | --- |
+| Monday | dunk-hosting, aws-base, tower-oauth2-resource-server | `* 0-5 * * 1` |
+| Tuesday | choreline, hiveshop | `* 0-5 * * 2` |
+| Wednesday | fit2g, kosing | `* 0-5 * * 3` |
+| Thursday | ask-david | `* 0-5 * * 4` |
+
+These are allowed windows, not guaranteed execution times. Routine branch updates
+and rebases outside the window wait for the next weekly slot.
 
 ## Validation
 
